@@ -14,7 +14,7 @@
 
     <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
         <div>
-            <h3 class="mb-1">Manajemen Produk</h3>
+            <h3 class="mb-1">Manajemen</h3>
             <p class="text-muted mb-0">
                 Kelola data, harga, stok, dan foto produk.
             </p>

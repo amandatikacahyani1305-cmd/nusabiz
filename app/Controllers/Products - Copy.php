@@ -1,7 +1,4 @@
-
-<?php
-
-namespace App\Controllers;
+<?php namespace App\Controllers;
 use App\Models\ProductModel;
 use App\Services\StockService;
 use Config\Database;
