@@ -1,0 +1,17 @@
+:root{--navy:#14213d;--blue:#3157d5;--purple:#7655d9;--ink:#1d2940;--muted:#748096;--line:#e8ecf4}
+*{box-sizing:border-box}body{background:#f5f7fc;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.app-nav{background:linear-gradient(100deg,#172b55,#394fc4 65%,#6b4ed0);box-shadow:0 5px 20px #1e2d5518}.navbar-brand span{color:#b9c7ff}
+.nav-link{color:#e5eaff!important;margin-right:.5rem}.nav-link:hover{color:#fff!important}
+.panel,.metric-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 8px 25px #24365b08}
+.metric-card{height:100%;background:linear-gradient(145deg,#fff,#f8f9ff)}.metric-label{font-size:.86rem;color:var(--muted);margin-bottom:10px}.metric-value{font-size:clamp(1.25rem,2vw,1.8rem);font-weight:800;letter-spacing:-.04em}
+.eyebrow{font-size:.7rem;font-weight:800;letter-spacing:.14em;color:var(--purple)}
+.btn-primary{background:linear-gradient(100deg,var(--blue),var(--purple));border:0}.btn-primary:hover{filter:brightness(.94)}
+.table thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:#75819a;background:#f8f9fd;border-bottom:1px solid var(--line)}
+.table td{font-size:.9rem}.insight-highlight{background:#f0f3ff;border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:5px}.insight-highlight strong{font-size:1.3rem;color:#354ec0}
+.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 15% 15%,#dfe6ff,transparent 35%),linear-gradient(135deg,#f6f7ff,#eef1fa)}
+.login-card{width:min(100%,440px);background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:0 25px 80px #1c2b5518}
+.brand-mark{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font-weight:900;font-size:1.8rem;display:grid;place-items:center;margin:0 auto 18px}
+.demo-hint{background:#f6f7fb;border-radius:12px;padding:12px 14px;font-size:.82rem;color:#65718a}
+.product-choice{border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:4px;transition:.15s}.product-choice:hover{border-color:#8999ee;background:#f8f9ff;transform:translateY(-1px)}.product-choice span{color:var(--blue);font-weight:700}.product-choice small{color:var(--muted)}
+@media(max-width:576px){.panel{padding:16px}.login-card{padding:26px 20px}}
+@media print{.app-nav,footer,button,.btn{display:none!important}body{background:#fff}.panel,.metric-card{box-shadow:none}}
